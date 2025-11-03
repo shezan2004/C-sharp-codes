@@ -1,0 +1,7 @@
+E:\C# Code\studentstructure\studentstructure\bin\Debug\studentstructure.exe.config
+E:\C# Code\studentstructure\studentstructure\bin\Debug\studentstructure.exe
+E:\C# Code\studentstructure\studentstructure\bin\Debug\studentstructure.pdb
+E:\C# Code\studentstructure\studentstructure\obj\Debug\studentstructure.csproj.AssemblyReference.cache
+E:\C# Code\studentstructure\studentstructure\obj\Debug\studentstructure.csproj.CoreCompileInputs.cache
+E:\C# Code\studentstructure\studentstructure\obj\Debug\studentstructure.exe
+E:\C# Code\studentstructure\studentstructure\obj\Debug\studentstructure.pdb

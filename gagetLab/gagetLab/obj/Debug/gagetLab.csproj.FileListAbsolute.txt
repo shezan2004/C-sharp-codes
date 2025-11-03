@@ -1,0 +1,7 @@
+E:\C# Code\gagetLab\gagetLab\bin\Debug\gagetLab.exe.config
+E:\C# Code\gagetLab\gagetLab\bin\Debug\gagetLab.exe
+E:\C# Code\gagetLab\gagetLab\bin\Debug\gagetLab.pdb
+E:\C# Code\gagetLab\gagetLab\obj\Debug\gagetLab.csproj.AssemblyReference.cache
+E:\C# Code\gagetLab\gagetLab\obj\Debug\gagetLab.csproj.CoreCompileInputs.cache
+E:\C# Code\gagetLab\gagetLab\obj\Debug\gagetLab.exe
+E:\C# Code\gagetLab\gagetLab\obj\Debug\gagetLab.pdb

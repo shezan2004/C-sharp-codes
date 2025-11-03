@@ -1,0 +1,7 @@
+E:\C# Code\associationLabTask\associationLabTask\bin\Debug\associationLabTask.exe.config
+E:\C# Code\associationLabTask\associationLabTask\bin\Debug\associationLabTask.exe
+E:\C# Code\associationLabTask\associationLabTask\bin\Debug\associationLabTask.pdb
+E:\C# Code\associationLabTask\associationLabTask\obj\Debug\associationLabTask.csproj.AssemblyReference.cache
+E:\C# Code\associationLabTask\associationLabTask\obj\Debug\associationLabTask.csproj.CoreCompileInputs.cache
+E:\C# Code\associationLabTask\associationLabTask\obj\Debug\associationLabTask.exe
+E:\C# Code\associationLabTask\associationLabTask\obj\Debug\associationLabTask.pdb

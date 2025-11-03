@@ -1,0 +1,7 @@
+E:\C# Code\returnn\returnn\bin\Debug\returnn.exe.config
+E:\C# Code\returnn\returnn\bin\Debug\returnn.exe
+E:\C# Code\returnn\returnn\bin\Debug\returnn.pdb
+E:\C# Code\returnn\returnn\obj\Debug\returnn.csproj.AssemblyReference.cache
+E:\C# Code\returnn\returnn\obj\Debug\returnn.csproj.CoreCompileInputs.cache
+E:\C# Code\returnn\returnn\obj\Debug\returnn.exe
+E:\C# Code\returnn\returnn\obj\Debug\returnn.pdb

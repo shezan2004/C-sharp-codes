@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "associationLabTask", "associationLabTask\associationLabTask.csproj", "{36749F1A-A0F8-44F2-86F4-4116895DCBBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36749F1A-A0F8-44F2-86F4-4116895DCBBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36749F1A-A0F8-44F2-86F4-4116895DCBBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36749F1A-A0F8-44F2-86F4-4116895DCBBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36749F1A-A0F8-44F2-86F4-4116895DCBBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64D4829D-9F0C-4485-97F0-9FB988D0DB67}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,7 @@
+E:\C# Code\delegates\delegates\bin\Debug\delegates.exe.config
+E:\C# Code\delegates\delegates\bin\Debug\delegates.exe
+E:\C# Code\delegates\delegates\bin\Debug\delegates.pdb
+E:\C# Code\delegates\delegates\obj\Debug\delegates.csproj.AssemblyReference.cache
+E:\C# Code\delegates\delegates\obj\Debug\delegates.csproj.CoreCompileInputs.cache
+E:\C# Code\delegates\delegates\obj\Debug\delegates.exe
+E:\C# Code\delegates\delegates\obj\Debug\delegates.pdb

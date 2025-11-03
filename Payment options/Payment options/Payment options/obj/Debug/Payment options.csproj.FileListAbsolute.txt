@@ -1,0 +1,12 @@
+C:\Users\Tasnim\source\repos\Payment options\Payment options\bin\Debug\Payment options.exe.config
+C:\Users\Tasnim\source\repos\Payment options\Payment options\bin\Debug\Payment options.exe
+C:\Users\Tasnim\source\repos\Payment options\Payment options\bin\Debug\Payment options.pdb
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.csproj.AssemblyReference.cache
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment_options.Form1.resources
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment_options.Properties.Resources.resources
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.csproj.GenerateResource.cache
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.csproj.CoreCompileInputs.cache
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.exe
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.pdb
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment options.exe.config
+C:\Users\Tasnim\source\repos\Payment options\Payment options\obj\Debug\Payment_options.Form2.resources

@@ -1,0 +1,7 @@
+E:\C# Code\jaggedArry\jaggedArry\bin\Debug\jaggedArry.exe.config
+E:\C# Code\jaggedArry\jaggedArry\bin\Debug\jaggedArry.exe
+E:\C# Code\jaggedArry\jaggedArry\bin\Debug\jaggedArry.pdb
+E:\C# Code\jaggedArry\jaggedArry\obj\Debug\jaggedArry.csproj.AssemblyReference.cache
+E:\C# Code\jaggedArry\jaggedArry\obj\Debug\jaggedArry.csproj.CoreCompileInputs.cache
+E:\C# Code\jaggedArry\jaggedArry\obj\Debug\jaggedArry.exe
+E:\C# Code\jaggedArry\jaggedArry\obj\Debug\jaggedArry.pdb

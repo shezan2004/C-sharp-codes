@@ -1,0 +1,14 @@
+E:\C# Code\HellloWorld\HellloWorld\bin\Debug\net9.0\HellloWorld.exe
+E:\C# Code\HellloWorld\HellloWorld\bin\Debug\net9.0\HellloWorld.deps.json
+E:\C# Code\HellloWorld\HellloWorld\bin\Debug\net9.0\HellloWorld.runtimeconfig.json
+E:\C# Code\HellloWorld\HellloWorld\bin\Debug\net9.0\HellloWorld.dll
+E:\C# Code\HellloWorld\HellloWorld\bin\Debug\net9.0\HellloWorld.pdb
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.AssemblyInfoInputs.cache
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.AssemblyInfo.cs
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.csproj.CoreCompileInputs.cache
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.dll
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\refint\HellloWorld.dll
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.pdb
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\HellloWorld.genruntimeconfig.cache
+E:\C# Code\HellloWorld\HellloWorld\obj\Debug\net9.0\ref\HellloWorld.dll

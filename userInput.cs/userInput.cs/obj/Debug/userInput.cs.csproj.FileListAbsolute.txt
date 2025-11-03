@@ -1,0 +1,7 @@
+E:\C# Code\userInput.cs\userInput.cs\bin\Debug\userInput.cs.exe.config
+E:\C# Code\userInput.cs\userInput.cs\bin\Debug\userInput.cs.exe
+E:\C# Code\userInput.cs\userInput.cs\bin\Debug\userInput.cs.pdb
+E:\C# Code\userInput.cs\userInput.cs\obj\Debug\userInput.cs.csproj.AssemblyReference.cache
+E:\C# Code\userInput.cs\userInput.cs\obj\Debug\userInput.cs.csproj.CoreCompileInputs.cache
+E:\C# Code\userInput.cs\userInput.cs\obj\Debug\userInput.cs.exe
+E:\C# Code\userInput.cs\userInput.cs\obj\Debug\userInput.cs.pdb

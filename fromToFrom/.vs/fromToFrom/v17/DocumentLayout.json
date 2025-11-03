@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\fromToFrom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|e:\\c# code\\fromtofrom\\fromtofrom\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|solutionrelative:fromtofrom\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|E:\\C# Code\\fromToFrom\\fromtofrom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|solutionrelative:fromtofrom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|E:\\C# Code\\fromToFrom\\fromtofrom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|solutionrelative:fromtofrom\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|E:\\C# Code\\fromToFrom\\fromtofrom\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DF44A1A-B6C6-4F5F-A79A-F33ED81B3F96}|fromToFrom\\fromToFrom.csproj|solutionrelative:fromtofrom\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form2.cs",
+              "RelativeDocumentMoniker": "fromToFrom\\Form2.cs",
+              "ToolTip": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form2.cs",
+              "RelativeToolTip": "fromToFrom\\Form2.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T01:15:39.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form1.cs",
+              "RelativeDocumentMoniker": "fromToFrom\\Form1.cs",
+              "ToolTip": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form1.cs",
+              "RelativeToolTip": "fromToFrom\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAApwBQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T01:13:27.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form1.cs",
+              "RelativeDocumentMoniker": "fromToFrom\\Form1.cs",
+              "ToolTip": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form1.cs [Design]",
+              "RelativeToolTip": "fromToFrom\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T00:53:23.24Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "81728dd2-4c8a-4ef8-8516-abfadb61b6bf",
+        "Display": 0,
+        "X": 357,
+        "Y": 161,
+        "Width": 1496,
+        "Height": 566,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form2.cs",
+              "RelativeDocumentMoniker": "fromToFrom\\Form2.cs",
+              "ToolTip": "E:\\C# Code\\fromToFrom\\fromToFrom\\Form2.cs [Design]",
+              "RelativeToolTip": "fromToFrom\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T00:55:09.941Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

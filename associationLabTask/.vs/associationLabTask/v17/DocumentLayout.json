@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\associationLabTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|E:\\C# Code\\associationLabTask\\associationlabtask\\m.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|solutionrelative:associationlabtask\\m.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|E:\\C# Code\\associationLabTask\\associationlabtask\\bookshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|solutionrelative:associationlabtask\\bookshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|e:\\c# code\\associationlabtask\\associationlabtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36749F1A-A0F8-44F2-86F4-4116895DCBBD}|associationLabTask\\associationLabTask.csproj|solutionrelative:associationlabtask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# Code\\associationLabTask\\associationLabTask\\Program.cs",
+              "RelativeDocumentMoniker": "associationLabTask\\Program.cs",
+              "ToolTip": "E:\\C# Code\\associationLabTask\\associationLabTask\\Program.cs",
+              "RelativeToolTip": "associationLabTask\\Program.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAA7wFoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T04:35:46.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookShop.cs",
+              "DocumentMoniker": "E:\\C# Code\\associationLabTask\\associationLabTask\\BookShop.cs",
+              "RelativeDocumentMoniker": "associationLabTask\\BookShop.cs",
+              "ToolTip": "E:\\C# Code\\associationLabTask\\associationLabTask\\BookShop.cs",
+              "RelativeToolTip": "associationLabTask\\BookShop.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwC8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T04:47:10.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "M.cs",
+              "DocumentMoniker": "E:\\C# Code\\associationLabTask\\associationLabTask\\M.cs",
+              "RelativeDocumentMoniker": "associationLabTask\\M.cs",
+              "ToolTip": "E:\\C# Code\\associationLabTask\\associationLabTask\\M.cs",
+              "RelativeToolTip": "associationLabTask\\M.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwDkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T04:58:02.404Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

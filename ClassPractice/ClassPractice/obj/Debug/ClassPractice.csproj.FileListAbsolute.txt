@@ -1,0 +1,7 @@
+E:\C# Code\ClassPractice\ClassPractice\bin\Debug\ClassPractice.exe.config
+E:\C# Code\ClassPractice\ClassPractice\bin\Debug\ClassPractice.exe
+E:\C# Code\ClassPractice\ClassPractice\bin\Debug\ClassPractice.pdb
+E:\C# Code\ClassPractice\ClassPractice\obj\Debug\ClassPractice.csproj.AssemblyReference.cache
+E:\C# Code\ClassPractice\ClassPractice\obj\Debug\ClassPractice.csproj.CoreCompileInputs.cache
+E:\C# Code\ClassPractice\ClassPractice\obj\Debug\ClassPractice.exe
+E:\C# Code\ClassPractice\ClassPractice\obj\Debug\ClassPractice.pdb

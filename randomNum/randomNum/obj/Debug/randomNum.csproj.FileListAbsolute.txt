@@ -1,0 +1,7 @@
+E:\C# Code\randomNum\randomNum\bin\Debug\randomNum.exe.config
+E:\C# Code\randomNum\randomNum\bin\Debug\randomNum.exe
+E:\C# Code\randomNum\randomNum\bin\Debug\randomNum.pdb
+E:\C# Code\randomNum\randomNum\obj\Debug\randomNum.csproj.AssemblyReference.cache
+E:\C# Code\randomNum\randomNum\obj\Debug\randomNum.csproj.CoreCompileInputs.cache
+E:\C# Code\randomNum\randomNum\obj\Debug\randomNum.exe
+E:\C# Code\randomNum\randomNum\obj\Debug\randomNum.pdb

@@ -1,0 +1,7 @@
+E:\C# Code\BookLab\BookLab\bin\Debug\BookLab.exe.config
+E:\C# Code\BookLab\BookLab\bin\Debug\BookLab.exe
+E:\C# Code\BookLab\BookLab\bin\Debug\BookLab.pdb
+E:\C# Code\BookLab\BookLab\obj\Debug\BookLab.csproj.AssemblyReference.cache
+E:\C# Code\BookLab\BookLab\obj\Debug\BookLab.csproj.CoreCompileInputs.cache
+E:\C# Code\BookLab\BookLab\obj\Debug\BookLab.exe
+E:\C# Code\BookLab\BookLab\obj\Debug\BookLab.pdb

@@ -1,0 +1,7 @@
+E:\C# Code\typeCasting.cs\typeCasting.cs\bin\Debug\typeCasting.cs.exe.config
+E:\C# Code\typeCasting.cs\typeCasting.cs\bin\Debug\typeCasting.cs.exe
+E:\C# Code\typeCasting.cs\typeCasting.cs\bin\Debug\typeCasting.cs.pdb
+E:\C# Code\typeCasting.cs\typeCasting.cs\obj\Debug\typeCasting.cs.csproj.AssemblyReference.cache
+E:\C# Code\typeCasting.cs\typeCasting.cs\obj\Debug\typeCasting.cs.csproj.CoreCompileInputs.cache
+E:\C# Code\typeCasting.cs\typeCasting.cs\obj\Debug\typeCasting.cs.exe
+E:\C# Code\typeCasting.cs\typeCasting.cs\obj\Debug\typeCasting.cs.pdb

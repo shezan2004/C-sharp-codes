@@ -1,0 +1,11 @@
+E:\C# Code\Labproject\Labproject\bin\Debug\Labproject.exe.config
+E:\C# Code\Labproject\Labproject\bin\Debug\Labproject.exe
+E:\C# Code\Labproject\Labproject\bin\Debug\Labproject.pdb
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.csproj.AssemblyReference.cache
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.Form1.resources
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.Properties.Resources.resources
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.csproj.GenerateResource.cache
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.csproj.CoreCompileInputs.cache
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.exe
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.pdb
+E:\C# Code\Labproject\Labproject\obj\Debug\Labproject.Form2.resources

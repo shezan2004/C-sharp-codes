@@ -1,0 +1,7 @@
+E:\C# Code\bookP\bookP\bin\Debug\bookP.exe.config
+E:\C# Code\bookP\bookP\bin\Debug\bookP.exe
+E:\C# Code\bookP\bookP\bin\Debug\bookP.pdb
+E:\C# Code\bookP\bookP\obj\Debug\bookP.csproj.AssemblyReference.cache
+E:\C# Code\bookP\bookP\obj\Debug\bookP.csproj.CoreCompileInputs.cache
+E:\C# Code\bookP\bookP\obj\Debug\bookP.exe
+E:\C# Code\bookP\bookP\obj\Debug\bookP.pdb

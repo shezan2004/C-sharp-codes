@@ -1,0 +1,7 @@
+E:\C# Code\hypotenuse\hypotenuse\bin\Debug\hypotenuse.exe.config
+E:\C# Code\hypotenuse\hypotenuse\bin\Debug\hypotenuse.exe
+E:\C# Code\hypotenuse\hypotenuse\bin\Debug\hypotenuse.pdb
+E:\C# Code\hypotenuse\hypotenuse\obj\Debug\hypotenuse.csproj.AssemblyReference.cache
+E:\C# Code\hypotenuse\hypotenuse\obj\Debug\hypotenuse.csproj.CoreCompileInputs.cache
+E:\C# Code\hypotenuse\hypotenuse\obj\Debug\hypotenuse.exe
+E:\C# Code\hypotenuse\hypotenuse\obj\Debug\hypotenuse.pdb

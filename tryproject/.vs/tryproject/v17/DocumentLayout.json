@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\tryproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|e:\\c# code\\tryproject\\tryproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|solutionrelative:tryproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|E:\\C# Code\\tryproject\\tryproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|solutionrelative:tryproject\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|E:\\C# Code\\tryproject\\tryproject\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{389F0B38-90E3-42CC-BD35-C6A9766400DD}|tryproject\\tryproject.csproj|solutionrelative:tryproject\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "E:\\C# Code\\tryproject\\tryproject\\Main.cs",
+              "RelativeDocumentMoniker": "tryproject\\Main.cs",
+              "ToolTip": "E:\\C# Code\\tryproject\\tryproject\\Main.cs [Design]",
+              "RelativeToolTip": "tryproject\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T16:46:12.491Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\C# Code\\tryproject\\tryproject\\Form1.cs",
+              "RelativeDocumentMoniker": "tryproject\\Form1.cs",
+              "ToolTip": "E:\\C# Code\\tryproject\\tryproject\\Form1.cs",
+              "RelativeToolTip": "tryproject\\Form1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T12:59:55.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\C# Code\\tryproject\\tryproject\\Form1.cs",
+              "RelativeDocumentMoniker": "tryproject\\Form1.cs",
+              "ToolTip": "E:\\C# Code\\tryproject\\tryproject\\Form1.cs [Design]",
+              "RelativeToolTip": "tryproject\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T08:44:56.865Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

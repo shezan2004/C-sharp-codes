@@ -1,0 +1,7 @@
+E:\C# Code\Primitive\Primitive\bin\Debug\Primitive.exe.config
+E:\C# Code\Primitive\Primitive\bin\Debug\Primitive.exe
+E:\C# Code\Primitive\Primitive\bin\Debug\Primitive.pdb
+E:\C# Code\Primitive\Primitive\obj\Debug\Primitive.csproj.AssemblyReference.cache
+E:\C# Code\Primitive\Primitive\obj\Debug\Primitive.csproj.CoreCompileInputs.cache
+E:\C# Code\Primitive\Primitive\obj\Debug\Primitive.exe
+E:\C# Code\Primitive\Primitive\obj\Debug\Primitive.pdb

@@ -1,0 +1,7 @@
+E:\C# Code\math.cs\math.cs\bin\Debug\math.cs.exe.config
+E:\C# Code\math.cs\math.cs\bin\Debug\math.cs.exe
+E:\C# Code\math.cs\math.cs\bin\Debug\math.cs.pdb
+E:\C# Code\math.cs\math.cs\obj\Debug\math.cs.csproj.AssemblyReference.cache
+E:\C# Code\math.cs\math.cs\obj\Debug\math.cs.csproj.CoreCompileInputs.cache
+E:\C# Code\math.cs\math.cs\obj\Debug\math.cs.exe
+E:\C# Code\math.cs\math.cs\obj\Debug\math.cs.pdb

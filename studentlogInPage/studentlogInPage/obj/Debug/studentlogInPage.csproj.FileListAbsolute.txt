@@ -1,0 +1,10 @@
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.csproj.AssemblyReference.cache
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\loginPage.Form1.resources
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.Properties.Resources.resources
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.csproj.GenerateResource.cache
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.csproj.CoreCompileInputs.cache
+E:\C# Code\studentlogInPage\studentlogInPage\bin\Debug\studentlogInPage.exe.config
+E:\C# Code\studentlogInPage\studentlogInPage\bin\Debug\studentlogInPage.exe
+E:\C# Code\studentlogInPage\studentlogInPage\bin\Debug\studentlogInPage.pdb
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.exe
+E:\C# Code\studentlogInPage\studentlogInPage\obj\Debug\studentlogInPage.pdb

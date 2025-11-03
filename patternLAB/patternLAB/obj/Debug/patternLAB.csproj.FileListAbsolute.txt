@@ -1,0 +1,7 @@
+E:\C# Code\patternLAB\patternLAB\bin\Debug\patternLAB.exe.config
+E:\C# Code\patternLAB\patternLAB\bin\Debug\patternLAB.exe
+E:\C# Code\patternLAB\patternLAB\bin\Debug\patternLAB.pdb
+E:\C# Code\patternLAB\patternLAB\obj\Debug\patternLAB.csproj.AssemblyReference.cache
+E:\C# Code\patternLAB\patternLAB\obj\Debug\patternLAB.csproj.CoreCompileInputs.cache
+E:\C# Code\patternLAB\patternLAB\obj\Debug\patternLAB.exe
+E:\C# Code\patternLAB\patternLAB\obj\Debug\patternLAB.pdb

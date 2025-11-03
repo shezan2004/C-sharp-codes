@@ -1,0 +1,7 @@
+E:\C# Code\printf\printf\bin\Debug\printf.exe.config
+E:\C# Code\printf\printf\bin\Debug\printf.exe
+E:\C# Code\printf\printf\bin\Debug\printf.pdb
+E:\C# Code\printf\printf\obj\Debug\printf.csproj.AssemblyReference.cache
+E:\C# Code\printf\printf\obj\Debug\printf.csproj.CoreCompileInputs.cache
+E:\C# Code\printf\printf\obj\Debug\printf.exe
+E:\C# Code\printf\printf\obj\Debug\printf.pdb

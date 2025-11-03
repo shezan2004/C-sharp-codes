@@ -1,0 +1,16 @@
+E:\C# Code\p\p\bin\Debug\p.exe.config
+E:\C# Code\p\p\bin\Debug\p.exe
+E:\C# Code\p\p\bin\Debug\p.pdb
+E:\C# Code\p\p\obj\Debug\p.csproj.AssemblyReference.cache
+E:\C# Code\p\p\obj\Debug\p.Properties.Resources.resources
+E:\C# Code\p\p\obj\Debug\p.csproj.GenerateResource.cache
+E:\C# Code\p\p\obj\Debug\p.csproj.CoreCompileInputs.cache
+E:\C# Code\p\p\obj\Debug\p.exe
+E:\C# Code\p\p\obj\Debug\p.pdb
+E:\C# Code\p\p\obj\Debug\p.address.resources
+E:\C# Code\p\p\obj\Debug\p.PlumbingServiceDashboard.resources
+E:\C# Code\p\p\obj\Debug\p.confirmation.resources
+E:\C# Code\p\p\obj\Debug\p.payment.resources
+E:\C# Code\p\p\obj\Debug\p.ElectricalServiceDashboard.resources
+E:\C# Code\p\p\obj\Debug\p.HouseShiftingDashBoard.resources
+E:\C# Code\p\p\obj\Debug\p.AppilanceServiceDashBoard.resources

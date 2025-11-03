@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\patterntask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{67DB279E-1786-41B5-8B48-2F187A5BEA06}|patterntask\\patterntask.csproj|e:\\c# code\\patterntask\\patterntask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{67DB279E-1786-41B5-8B48-2F187A5BEA06}|patterntask\\patterntask.csproj|solutionrelative:patterntask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# Code\\patterntask\\patterntask\\Program.cs",
+              "RelativeDocumentMoniker": "patterntask\\Program.cs",
+              "ToolTip": "E:\\C# Code\\patterntask\\patterntask\\Program.cs",
+              "RelativeToolTip": "patterntask\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T00:25:01.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

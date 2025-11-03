@@ -1,0 +1,11 @@
+E:\C# Code\tryproject\tryproject\bin\Debug\tryproject.exe.config
+E:\C# Code\tryproject\tryproject\bin\Debug\tryproject.exe
+E:\C# Code\tryproject\tryproject\bin\Debug\tryproject.pdb
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.csproj.AssemblyReference.cache
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.Form1.resources
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.Properties.Resources.resources
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.csproj.GenerateResource.cache
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.csproj.CoreCompileInputs.cache
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.exe
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.pdb
+E:\C# Code\tryproject\tryproject\obj\Debug\tryproject.Main.resources

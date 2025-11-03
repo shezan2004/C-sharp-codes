@@ -1,0 +1,7 @@
+E:\C# Code\stringMethods\stringMethods\bin\Debug\stringMethods.exe.config
+E:\C# Code\stringMethods\stringMethods\bin\Debug\stringMethods.exe
+E:\C# Code\stringMethods\stringMethods\bin\Debug\stringMethods.pdb
+E:\C# Code\stringMethods\stringMethods\obj\Debug\stringMethods.csproj.AssemblyReference.cache
+E:\C# Code\stringMethods\stringMethods\obj\Debug\stringMethods.csproj.CoreCompileInputs.cache
+E:\C# Code\stringMethods\stringMethods\obj\Debug\stringMethods.exe
+E:\C# Code\stringMethods\stringMethods\obj\Debug\stringMethods.pdb

@@ -1,0 +1,7 @@
+E:\C# Code\arryPractice\arryPractice\bin\Debug\arryPractice.exe.config
+E:\C# Code\arryPractice\arryPractice\bin\Debug\arryPractice.exe
+E:\C# Code\arryPractice\arryPractice\bin\Debug\arryPractice.pdb
+E:\C# Code\arryPractice\arryPractice\obj\Debug\arryPractice.csproj.AssemblyReference.cache
+E:\C# Code\arryPractice\arryPractice\obj\Debug\arryPractice.csproj.CoreCompileInputs.cache
+E:\C# Code\arryPractice\arryPractice\obj\Debug\arryPractice.exe
+E:\C# Code\arryPractice\arryPractice\obj\Debug\arryPractice.pdb

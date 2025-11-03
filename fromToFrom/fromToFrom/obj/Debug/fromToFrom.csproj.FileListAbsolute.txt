@@ -1,0 +1,11 @@
+E:\C# Code\fromToFrom\fromToFrom\bin\Debug\fromToFrom.exe.config
+E:\C# Code\fromToFrom\fromToFrom\bin\Debug\fromToFrom.exe
+E:\C# Code\fromToFrom\fromToFrom\bin\Debug\fromToFrom.pdb
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.csproj.AssemblyReference.cache
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.Form1.resources
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.Form2.resources
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.Properties.Resources.resources
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.csproj.GenerateResource.cache
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.csproj.CoreCompileInputs.cache
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.exe
+E:\C# Code\fromToFrom\fromToFrom\obj\Debug\fromToFrom.pdb

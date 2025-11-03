@@ -1,0 +1,7 @@
+E:\C# Code\switchh\switchh\bin\Debug\switchh.exe.config
+E:\C# Code\switchh\switchh\bin\Debug\switchh.exe
+E:\C# Code\switchh\switchh\bin\Debug\switchh.pdb
+E:\C# Code\switchh\switchh\obj\Debug\switchh.csproj.AssemblyReference.cache
+E:\C# Code\switchh\switchh\obj\Debug\switchh.csproj.CoreCompileInputs.cache
+E:\C# Code\switchh\switchh\obj\Debug\switchh.exe
+E:\C# Code\switchh\switchh\obj\Debug\switchh.pdb

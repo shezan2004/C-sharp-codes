@@ -1,0 +1,7 @@
+E:\C# Code\factorial\factorial\bin\Debug\factorial.exe.config
+E:\C# Code\factorial\factorial\bin\Debug\factorial.exe
+E:\C# Code\factorial\factorial\bin\Debug\factorial.pdb
+E:\C# Code\factorial\factorial\obj\Debug\factorial.csproj.AssemblyReference.cache
+E:\C# Code\factorial\factorial\obj\Debug\factorial.csproj.CoreCompileInputs.cache
+E:\C# Code\factorial\factorial\obj\Debug\factorial.exe
+E:\C# Code\factorial\factorial\obj\Debug\factorial.pdb

@@ -1,0 +1,14 @@
+E:\C# Code\Practice\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.exe
+E:\C# Code\Practice\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.deps.json
+E:\C# Code\Practice\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.runtimeconfig.json
+E:\C# Code\Practice\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.dll
+E:\C# Code\Practice\HelloWorldApp\bin\Debug\net9.0\HelloWorldApp.pdb
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfoInputs.cache
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.AssemblyInfo.cs
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.csproj.CoreCompileInputs.cache
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.dll
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\refint\HelloWorldApp.dll
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.pdb
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\HelloWorldApp.genruntimeconfig.cache
+E:\C# Code\Practice\HelloWorldApp\obj\Debug\net9.0\ref\HelloWorldApp.dll

@@ -1,0 +1,7 @@
+E:\C# Code\arrry\arrry\bin\Debug\arrry.exe.config
+E:\C# Code\arrry\arrry\bin\Debug\arrry.exe
+E:\C# Code\arrry\arrry\bin\Debug\arrry.pdb
+E:\C# Code\arrry\arrry\obj\Debug\arrry.csproj.AssemblyReference.cache
+E:\C# Code\arrry\arrry\obj\Debug\arrry.csproj.CoreCompileInputs.cache
+E:\C# Code\arrry\arrry\obj\Debug\arrry.exe
+E:\C# Code\arrry\arrry\obj\Debug\arrry.pdb

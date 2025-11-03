@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\consoleapp1\\m.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\m.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|e:\\c# code\\consoleapp1\\consoleapp1\\consoleapp1\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\consoleapp1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9C77F16-91A0-47C6-98A2-E9E926456148}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "M.cs",
+              "DocumentMoniker": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\M.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\M.cs",
+              "ToolTip": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\M.cs",
+              "RelativeToolTip": "ConsoleApp1\\M.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwCwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T05:37:08.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\Manager.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Manager.cs",
+              "ToolTip": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\Manager.cs",
+              "RelativeToolTip": "ConsoleApp1\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T05:37:08.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\Person.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Person.cs",
+              "ToolTip": "E:\\C# Code\\ConsoleApp1\\ConsoleApp1\\ConsoleApp1\\Person.cs",
+              "RelativeToolTip": "ConsoleApp1\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T05:37:08.814Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

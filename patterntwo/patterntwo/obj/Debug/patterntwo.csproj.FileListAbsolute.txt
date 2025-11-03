@@ -1,0 +1,7 @@
+E:\C# Code\patterntwo\patterntwo\obj\Debug\patterntwo.csproj.AssemblyReference.cache
+E:\C# Code\patterntwo\patterntwo\obj\Debug\patterntwo.csproj.CoreCompileInputs.cache
+E:\C# Code\patterntwo\patterntwo\bin\Debug\patterntwo.exe.config
+E:\C# Code\patterntwo\patterntwo\bin\Debug\patterntwo.exe
+E:\C# Code\patterntwo\patterntwo\bin\Debug\patterntwo.pdb
+E:\C# Code\patterntwo\patterntwo\obj\Debug\patterntwo.exe
+E:\C# Code\patterntwo\patterntwo\obj\Debug\patterntwo.pdb

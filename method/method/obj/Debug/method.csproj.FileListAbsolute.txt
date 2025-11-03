@@ -1,0 +1,7 @@
+E:\C# Code\method\method\bin\Debug\method.exe.config
+E:\C# Code\method\method\bin\Debug\method.exe
+E:\C# Code\method\method\bin\Debug\method.pdb
+E:\C# Code\method\method\obj\Debug\method.csproj.AssemblyReference.cache
+E:\C# Code\method\method\obj\Debug\method.csproj.CoreCompileInputs.cache
+E:\C# Code\method\method\obj\Debug\method.exe
+E:\C# Code\method\method\obj\Debug\method.pdb

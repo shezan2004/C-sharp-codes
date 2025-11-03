@@ -1,0 +1,184 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employeeloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employeeloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employeeloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employeeloginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employee register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employee register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employeedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employeedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employee register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employee register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\employeedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\employeedelete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\applianceservicedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\applianceservicedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\houseshiftingdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\houseshiftingdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\electricalservicedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\electricalservicedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|e:\\project\\oop project\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FECC9E0-06A4-483A-9647-5EF91ABCF0A9}|Oop project\\Oop project.csproj|solutionrelative:oop project\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "employeeLoginForm.cs",
+              "DocumentMoniker": "E:\\project\\Oop project\\employeeLoginForm.cs",
+              "RelativeDocumentMoniker": "Oop project\\employeeLoginForm.cs",
+              "ToolTip": "E:\\project\\Oop project\\employeeLoginForm.cs",
+              "RelativeToolTip": "Oop project\\employeeLoginForm.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAtwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:39:14.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "employeeLoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\employeeLoginForm.cs",
+              "RelativeDocumentMoniker": "Oop project\\employeeLoginForm.cs",
+              "ToolTip": "E:\\project\\Oop project\\employeeLoginForm.cs [Design]",
+              "RelativeToolTip": "Oop project\\employeeLoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:39:12.77Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "employeeDelete.cs",
+              "DocumentMoniker": "E:\\project\\Oop project\\employeeDelete.cs",
+              "RelativeDocumentMoniker": "Oop project\\employeeDelete.cs",
+              "ToolTip": "E:\\project\\Oop project\\employeeDelete.cs",
+              "RelativeToolTip": "Oop project\\employeeDelete.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwCkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:36:52.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "employeeDelete.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\employeeDelete.cs",
+              "RelativeDocumentMoniker": "Oop project\\employeeDelete.cs",
+              "ToolTip": "E:\\project\\Oop project\\employeeDelete.cs [Design]",
+              "RelativeToolTip": "Oop project\\employeeDelete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:36:50.026Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee register.cs",
+              "DocumentMoniker": "E:\\project\\Oop project\\Employee register.cs",
+              "RelativeDocumentMoniker": "Oop project\\Employee register.cs",
+              "ToolTip": "E:\\project\\Oop project\\Employee register.cs",
+              "RelativeToolTip": "Oop project\\Employee register.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAcwAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:35:51.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee register.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\Employee register.cs",
+              "RelativeDocumentMoniker": "Oop project\\Employee register.cs",
+              "ToolTip": "E:\\project\\Oop project\\Employee register.cs [Design]",
+              "RelativeToolTip": "Oop project\\Employee register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:35:49.526Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplianceServiceDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\ApplianceServiceDashboard.cs",
+              "RelativeDocumentMoniker": "Oop project\\ApplianceServiceDashboard.cs",
+              "ToolTip": "E:\\project\\Oop project\\ApplianceServiceDashboard.cs [Design]",
+              "RelativeToolTip": "Oop project\\ApplianceServiceDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:17:11.387Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HouseShiftingDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\HouseShiftingDashboard.cs",
+              "RelativeDocumentMoniker": "Oop project\\HouseShiftingDashboard.cs",
+              "ToolTip": "E:\\project\\Oop project\\HouseShiftingDashboard.cs [Design]",
+              "RelativeToolTip": "Oop project\\HouseShiftingDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:16:34.289Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ElectricalServiceDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\project\\Oop project\\ElectricalServiceDashboard.cs",
+              "RelativeDocumentMoniker": "Oop project\\ElectricalServiceDashboard.cs",
+              "ToolTip": "E:\\project\\Oop project\\ElectricalServiceDashboard.cs [Design]",
+              "RelativeToolTip": "Oop project\\ElectricalServiceDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:15:14.081Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "address.cs",
+              "DocumentMoniker": "E:\\project\\Oop project\\address.cs",
+              "RelativeDocumentMoniker": "Oop project\\address.cs",
+              "ToolTip": "E:\\project\\Oop project\\address.cs",
+              "RelativeToolTip": "Oop project\\address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T08:13:10.191Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

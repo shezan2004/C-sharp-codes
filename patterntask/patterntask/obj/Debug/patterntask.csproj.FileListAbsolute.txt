@@ -1,0 +1,7 @@
+E:\C# Code\patterntask\patterntask\bin\Debug\patterntask.exe.config
+E:\C# Code\patterntask\patterntask\bin\Debug\patterntask.exe
+E:\C# Code\patterntask\patterntask\bin\Debug\patterntask.pdb
+E:\C# Code\patterntask\patterntask\obj\Debug\patterntask.csproj.AssemblyReference.cache
+E:\C# Code\patterntask\patterntask\obj\Debug\patterntask.csproj.CoreCompileInputs.cache
+E:\C# Code\patterntask\patterntask\obj\Debug\patterntask.exe
+E:\C# Code\patterntask\patterntask\obj\Debug\patterntask.pdb

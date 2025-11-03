@@ -1,0 +1,7 @@
+E:\C# Code\oddEven\oddEven\bin\Debug\oddEven.exe.config
+E:\C# Code\oddEven\oddEven\bin\Debug\oddEven.exe
+E:\C# Code\oddEven\oddEven\bin\Debug\oddEven.pdb
+E:\C# Code\oddEven\oddEven\obj\Debug\oddEven.csproj.AssemblyReference.cache
+E:\C# Code\oddEven\oddEven\obj\Debug\oddEven.csproj.CoreCompileInputs.cache
+E:\C# Code\oddEven\oddEven\obj\Debug\oddEven.exe
+E:\C# Code\oddEven\oddEven\obj\Debug\oddEven.pdb

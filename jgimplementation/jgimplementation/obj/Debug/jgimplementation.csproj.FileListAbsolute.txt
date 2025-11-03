@@ -1,0 +1,7 @@
+E:\C# Code\jgimplementation\jgimplementation\bin\Debug\jgimplementation.exe.config
+E:\C# Code\jgimplementation\jgimplementation\bin\Debug\jgimplementation.exe
+E:\C# Code\jgimplementation\jgimplementation\bin\Debug\jgimplementation.pdb
+E:\C# Code\jgimplementation\jgimplementation\obj\Debug\jgimplementation.csproj.AssemblyReference.cache
+E:\C# Code\jgimplementation\jgimplementation\obj\Debug\jgimplementation.csproj.CoreCompileInputs.cache
+E:\C# Code\jgimplementation\jgimplementation\obj\Debug\jgimplementation.exe
+E:\C# Code\jgimplementation\jgimplementation\obj\Debug\jgimplementation.pdb

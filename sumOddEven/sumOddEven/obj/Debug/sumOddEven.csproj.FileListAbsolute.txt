@@ -1,0 +1,7 @@
+E:\C# Code\sumOddEven\sumOddEven\bin\Debug\sumOddEven.exe.config
+E:\C# Code\sumOddEven\sumOddEven\bin\Debug\sumOddEven.exe
+E:\C# Code\sumOddEven\sumOddEven\bin\Debug\sumOddEven.pdb
+E:\C# Code\sumOddEven\sumOddEven\obj\Debug\sumOddEven.csproj.AssemblyReference.cache
+E:\C# Code\sumOddEven\sumOddEven\obj\Debug\sumOddEven.csproj.CoreCompileInputs.cache
+E:\C# Code\sumOddEven\sumOddEven\obj\Debug\sumOddEven.exe
+E:\C# Code\sumOddEven\sumOddEven\obj\Debug\sumOddEven.pdb

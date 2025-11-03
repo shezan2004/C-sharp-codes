@@ -1,0 +1,7 @@
+E:\C# Code\AllevenNumber\AllevenNumber\bin\Debug\AllevenNumber.exe.config
+E:\C# Code\AllevenNumber\AllevenNumber\bin\Debug\AllevenNumber.exe
+E:\C# Code\AllevenNumber\AllevenNumber\bin\Debug\AllevenNumber.pdb
+E:\C# Code\AllevenNumber\AllevenNumber\obj\Debug\AllevenNumber.csproj.AssemblyReference.cache
+E:\C# Code\AllevenNumber\AllevenNumber\obj\Debug\AllevenNumber.csproj.CoreCompileInputs.cache
+E:\C# Code\AllevenNumber\AllevenNumber\obj\Debug\AllevenNumber.exe
+E:\C# Code\AllevenNumber\AllevenNumber\obj\Debug\AllevenNumber.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C# Code\\sumOddEven\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84FA5F69-7A0A-4E4D-B8FB-E0049A2E90CA}|sumOddEven\\sumOddEven.csproj|e:\\c# code\\sumoddeven\\sumoddeven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84FA5F69-7A0A-4E4D-B8FB-E0049A2E90CA}|sumOddEven\\sumOddEven.csproj|solutionrelative:sumoddeven\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C# Code\\sumOddEven\\sumOddEven\\Program.cs",
+              "RelativeDocumentMoniker": "sumOddEven\\Program.cs",
+              "ToolTip": "E:\\C# Code\\sumOddEven\\sumOddEven\\Program.cs",
+              "RelativeToolTip": "sumOddEven\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-13T05:07:44.792Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
